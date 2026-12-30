@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>خلية خالد | حبّة ورا حبّة</title>
+<meta name="description" content="منيو خلية خالد: الخلية والحلا وكب بايتس والمشروبات والصوصات الجانبية. اختر خليتك وشاهد تحضيرها، ثم اطلب من منصة الطلب.">
+<meta name="theme-color" content="#00417F">
+<link rel="icon" href="assets/logo.webp"><link rel="stylesheet" href="design.css">
+</head>
+<body>
+<a class="skip" href="#menu">انتقل إلى المنيو</a>
+<header id="header">
+ <div class="bar">
+  <a class="logo" href="#home" aria-label="خلية خالد، الصفحة الرئيسية"><img src="assets/logo.webp" alt="خلية خالد"></a>
+  <nav id="navigation"><a href="#menu">المنيو</a><a href="#build">جهّز طلبك</a><a href="#story">حكاية الخلية</a><a href="#branches">فروعنا</a></nav>
+  <div class="tools"><a class="primary" href="https://khaliatkhalid.my.taker.io/menu" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 10a4 4 0 0 1-8 0"/><path d="M3.103 6.034h17.794"/><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"/></svg> اطلب الآن</a><button class="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="navigation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg></button></div>
+ </div>
+ <div class="progress"></div>
+</header>
+<main>
+<section id="home" aria-label="خلية خالد">
+ <div class="stage">
+  <div class="lighting"></div>
+  <div class="motes" aria-hidden="true"></div>
+  <div class="frame" aria-hidden="true"><b></b><b></b><b></b><b></b></div>
+  <div class="shot" aria-hidden="true">
+   <div class="fire"></div>
+   <div class="food">
+    <img class="mainbread" src="assets/p13.webp" alt="" fetchpriority="high">
+    <img class="part leftbun" src="assets/bun.webp" alt="">
+    <img class="part rightbun" src="assets/bun.webp" alt="">
+    <img class="part cream" src="assets/cheese.webp" alt="">
+    <img class="part seedA" src="assets/seeds.webp" alt="">
+    <img class="part seedB" src="assets/seeds.webp" alt="">
+    <img class="part seedC" src="assets/seeds.webp" alt="">
+   </div>
+  </div>
+  <div class="headline">
+   <div class="micro"><i></i>طازجة من الفرن</div>
+   <h1>خلية خالد</h1>
+   <div class="tag"><em>//</em> حبّة ورا حبّة</div>
+   <div class="herolinks"><a href="#menu">تصفّح المنيو <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 7 7 17"/><path d="M17 17H7V7"/></svg></a></div>
+  </div>
+  <div class="footage">
+   <span class="mark" dir="ltr"><strong>01</strong> <i></i> 04</span>
+   <button class="play"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></svg> شاهد الحركة</button>
+   <span class="scroll">مرّر لاكتشاف النكهة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></span>
+  </div>
+  <div class="filmline"><b></b></div>
+ </div>
+</section>
+<section id="menu" class="wrap">
+ <div class="sectionTitle"><span class="n">01</span><div><div class="micro"><i></i>منيو خلية خالد</div><h2>وش تشتهي اليوم؟</h2></div><button id="searchBtn" aria-label="ابحث عن صنف" class="outline" aria-expanded="false" aria-controls="searchBox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg> <span>ابحث عن صنف</span></button></div>
+ <div id="searchBox" hidden><input type="search" id="search" placeholder="اكتب اسم الصنف" aria-label="ابحث في كل الأصناف"><button aria-label="إغلاق البحث" id="cancelSearch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
+ <div id="cats" aria-label="الأصناف"></div>
+ <div id="items" aria-live="polite"></div>
+ <div class="moreline"><button id="more" class="outline">عرض المزيد <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></button></div>
+</section>
+<section id="build"><div class="wrap">
+ <div class="sectionTitle"><span class="n">02</span><div><div class="micro"><i></i>من المنيو</div><h2>جهّز طلبك</h2></div></div>
+ <div class="studio">
+  <div class="base"><h3>اختر الخلية</h3><div id="breads"></div><select id="allBreads" aria-label="جميع أصناف الخلية"></select></div>
+  <div class="tray">
+   <div class="stage2"><div class="picked"></div><div id="coating" aria-hidden="true"></div></div>
+   <div id="steps"><p id="stepname">عجينة الخلية</p><ol aria-hidden="true"></ol></div>
+   <div class="trayline"><div class="flavours" aria-live="polite">خلية كلاسيك</div><button id="replay" hidden></button><button id="jump" hidden></button></div>
+   <div id="mix" hidden><div><button data-half="right">النصف الأيمن</button><button data-half="left">النصف الأيسر</button></div></div>
+  </div>
+  <div class="sauceList">
+   <div class="cap"><h3>صوصات جانبية</h3><button id="clear" disabled>إزالة الكل</button></div>
+   <p class="separate">توصلك في عبوات منفصلة مع الطلب</p><div id="sides"></div>
+  </div>
+  <div class="ticket">
+   <div class="paper"><h3>ملخّص طلبك</h3><div class="summary" aria-live="polite"></div>
+    <div class="actions"><b>الكمية</b><div class="count"><button id="plus" aria-label="زيادة الكمية"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></button><span id="qty">١</span><button id="minus" aria-label="تقليل الكمية"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg></button></div></div>
+   </div>
+   <button class="primary review">راجع اختياراتك <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></button>
+  </div>
+ </div>
+<p class="disclaimer">الصوصات الجانبية اختيارية، وتُقدَّم منفصلة عن الخلية.</p>
+</div></section>
+<section id="story">
+ <div class="wrap"><div class="sectionTitle"><span class="n">03</span><div><div class="micro"><i></i>حكاية الخلية</div><h2>من العجين إلى اللّمّة</h2></div></div>
+ <div class="facts">
+  <div><b>١</b><h3>العجينة</h3><p>كل حبّة تبدأ بقطعة صغيرة من عجين طري.</p></div>
+  <div><b>٢</b><h3>قبل الفرن</h3><p>رشّة واحدة لكل خلية. سمسم وحبة البركة للكلاسيك، والزعتر وحده، والقرفة وحدها.</p></div>
+  <div><b>٣</b><h3>الفرن</h3><p>تنتفخ الحبّات وتتقارب، ويتلوّن الوجه بالذهبي.</p></div>
+  <div><b>٤</b><h3>بعد الفرن</h3><p>نضيف صوص الصنف بعد الخَبز. والعبوات الجانبية توصلك منفصلة.</p></div>
+ </div></div>
+ <div class="dusting"><div class="wrap">
+  <div class="dustcopy"><h3>لكل خلية رشّتها قبل الفرن</h3><p>نبدأ بعجينة فاضية، ونرشّ عليها رشّة واحدة.</p>
+   <div class="dusts" role="group" aria-label="شاهد الرشّة على العجينة"><button data-dust="classic" aria-pressed="false">كلاسيك</button><button data-dust="cinnamon" aria-pressed="false">عند طلب القرفة</button><button data-dust="zaatar" aria-pressed="false">نوتيلا زعتر</button></div>
+   <p class="dustnote">مشهد توضيحي للتحضير. الأصناف المتاحة للطلب في المنيو.</p></div>
+  <div class="dustview"><div id="dust" aria-hidden="true"></div><p id="dustname" aria-live="polite">عجينة فاضية</p></div>
+ </div></div>
+ <div class="oven"><div class="wrap"><div class="micro"><i></i>خلية كلاسيك</div><h2>من فرننا<br>إلى جمعتكم</h2><a class="primary" href="#build">جهّز طلبك <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></a></div></div>
+</section>
+<section class="wrap" id="branches">
+ <div class="sectionTitle"><span class="n">04</span><div><div class="micro"><i></i>فروعنا</div><h2>وين نلقاك؟</h2></div></div>
+ <div class="countries"><div id="regions"></div><div class="app"><img alt="" src="assets/p20.webp"><div><h3>توصيل أو استلام؟</h3><p>اختر اللي يناسبك في تطبيق خلية خالد.</p><a href="https://onelink.to/a43gf5" target="_blank" rel="noopener" class="lineLink">حمّل التطبيق <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17V7h10"/><path d="M17 17 7 7"/></svg></a></div></div></div>
+</section>
+</main>
+<footer><div class="wrap"><a class="logo" aria-label="خلية خالد" href="#home"><img alt="خلية خالد" src="assets/logo.webp"></a><div class="endlinks"></div><a href="#home" aria-label="العودة إلى البداية" class="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a></div></footer>
+<dialog id="detail" aria-labelledby="dialogName"><button class="close" aria-label="إغلاق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button><div id="content"></div></dialog>
+<noscript><p class="wrap">تصفّح الأصناف واطلب من <a href="https://khaliatkhalid.my.taker.io/menu">منصة الطلب</a>.</p></noscript>
+<script src="catalog.js"></script><script src="pour.js"></script><script src="prototype.js"></script>
+</body></html>
